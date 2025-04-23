@@ -23,4 +23,10 @@ Este projeto visa desenvolver um sistema de IA para identificar acessos anómalo
 - Integrar sistema de alertas
 - Criar visualizações e dashboards
 
+## Participantes
+
+- Lourenço Correia nº 60983
+- Diogo Piçarra nº 60589
+- Catarina Valério nº 58546
+- Rodrigo Pereira nº 60608
 
