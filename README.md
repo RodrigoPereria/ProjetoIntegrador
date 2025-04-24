@@ -1,13 +1,13 @@
 # Projeto-Integrador
 
-Este projeto visa desenvolver um sistema de IA para identificar acessos anómalos a dados sensíveis, com base em logs de utilizadores. Utiliza redes neurais como Autoencoders e LSTM, treinadas para reconhecer desvios em relação ao comportamento normal dos utilizadores.
+Este projeto tem como objetivo desenvolver um sistema de Inteligência Artificial capaz de detetar acessos anómalos a dados sensíveis, com base na análise de logs de utilizadores. Serão utilizadas redes neurais, como Autoencoders e LSTM, treinadas para identificar desvios face ao comportamento habitual dos utilizadores.
 
 ## Objetivos
-- Recolher e processar dados de acesso a sistemas
-- Analisar padrões de comportamento normais
-- Treinar redes neurais para deteção de anomalias
-- Avaliar os resultados com métricas de precisão e recall
-- Gerar alertas automáticos
+- Recolher e processar dados de acesso aos sistemas
+- Analisar padrões comportamentais considerados normais
+- Treinar redes neurais para a deteção de anomalias
+- Avaliar os resultados através de métricas como precisão e recall
+- Gerar alertas automáticos sempre que forem detetadas irregularidades
 
 ## Tecnologias
 - Python, TensorFlow/PyTorch, Pandas, Scikit-learn
