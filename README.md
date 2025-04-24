@@ -14,15 +14,6 @@ Este projeto visa desenvolver um sistema de IA para identificar acessos anómalo
 - PostgreSQL ou MongoDB
 - (Opcional) Elasticsearch + Kibana
 
-## Tarefas Planeadas
-- Simular/recolher logs de acesso
-- Pré-processar os dados
-- Implementar Autoencoder
-- Treinar e avaliar o modelo
-- Testar LSTM como alternativa
-- Integrar sistema de alertas
-- Criar visualizações e dashboards
-
 ## Participantes
 
 - Lourenço Correia nº 60983
