@@ -17,6 +17,19 @@ Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataform
 - table_calendar (vista de calendário) e percent_indicator (gráficos)
 - Gestão de estado: Provider, Riverpod ou BLoC
 
+## Coaching Conversacional e Feedback Personalizado
+Para enriquecer a experiência, integramos um LLM que age como coach pessoal:
+
+O que faz:
+- Conversa e motiva o utilizador.
+- Sugere ajustes de metas e responde a dúvidas, por exemplo: “Por que não consigo manter o hábito de acordar cedo?”.
+
+Como funciona:
+
+- Recolhe o histórico dos hábitos (últimos 7–30 dias) para dar contexto.
+- Constrói prompts que incluem: histórico de hábitos + objetivo do utilizador + pergunta.
+- Gera respostas num tom motivacional, com dicas práticas e personalizadas.
+
 ## Participantes
 
 - Lourenço Correia nº 60983
