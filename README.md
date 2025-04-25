@@ -1,6 +1,6 @@
 # Projeto-Integrador
 
-Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataforma em Flutter para auxiliar o utilizador a criar e manter cadeias de hábitos, reforçando comportamentos saudáveis ou produtivos através de notificações diárias e visualização de progresso.
+Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataforma em para auxiliar o utilizador a criar e manter cadeias de hábitos, reforçando comportamentos saudáveis ou produtivos através de notificações diárias e visualização de progresso.
 
 ## Objetivos
 - Permitir criar, editar e eliminar hábitos com título, ícone, cor e descrição.
