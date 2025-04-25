@@ -1,18 +1,21 @@
 # Projeto-Integrador
 
-Este projeto tem como objetivo desenvolver um sistema de Inteligência Artificial capaz de detetar acessos anómalos a dados sensíveis, com base na análise de logs de utilizadores. Serão utilizadas redes neurais, como Autoencoders e LSTM, treinadas para identificar desvios face ao comportamento habitual dos utilizadores.
+Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataforma em Flutter para auxiliar o utilizador a criar e manter cadeias de hábitos, reforçando comportamentos saudáveis ou produtivos através de notificações diárias e visualização de progresso.
 
 ## Objetivos
-- Recolher e processar dados de acesso aos sistemas
-- Analisar padrões comportamentais considerados normais
-- Treinar redes neurais para a deteção de anomalias
-- Avaliar os resultados através de métricas como precisão e recall
-- Gerar alertas automáticos sempre que forem detetadas irregularidades
+- Permitir criar, editar e eliminar hábitos com título, ícone, cor e descrição.
+- Definir frequências: diária, dias específicos da semana ou intervalos de horas.
+- Enviar lembretes por push notifications (FCM) e notificações locais nos horários configurados.
+- Registar a conclusão dos hábitos diretamente da notificação ou manualmente na app.
+- Exibir progresso mensal em calendário e estatísticas (streak atual, streak mais longo e percentagem de conclusão).
+- Assegurar funcionamento offline básico e sincronização com Firestore para backup e restauro.
 
 ## Tecnologias
-- Python, TensorFlow/PyTorch, Pandas, Scikit-learn
-- PostgreSQL ou MongoDB
-- (Opcional) Elasticsearch + Kibana
+- Flutter & Dart
+- Firebase Auth (autenticação) e Cloud Firestore (persistência)
+- Firebase Cloud Messaging e flutter_local_notifications (notificações)
+- table_calendar (vista de calendário) e percent_indicator (gráficos)
+- Gestão de estado: Provider, Riverpod ou BLoC
 
 ## Participantes
 
