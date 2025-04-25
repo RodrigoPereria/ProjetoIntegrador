@@ -8,7 +8,6 @@ Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataform
 - Enviar lembretes por push notifications (FCM) e notificações locais nos horários configurados.
 - Registar a conclusão dos hábitos diretamente da notificação ou manualmente na app.
 - Exibir progresso mensal em calendário e estatísticas (streak atual, streak mais longo e percentagem de conclusão).
-- Assegurar funcionamento offline básico e sincronização com Firestore para backup e restauro.
 
 ## Coaching Conversacional e Feedback Personalizado
 Para enriquecer a experiência, integramos um LLM que age como coach pessoal:
