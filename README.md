@@ -10,13 +10,6 @@ Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataform
 - Exibir progresso mensal em calendário e estatísticas (streak atual, streak mais longo e percentagem de conclusão).
 - Assegurar funcionamento offline básico e sincronização com Firestore para backup e restauro.
 
-## Tecnologias
-- Flutter & Dart
-- Firebase Auth (autenticação) e Cloud Firestore (persistência)
-- Firebase Cloud Messaging e flutter_local_notifications (notificações)
-- table_calendar (vista de calendário) e percent_indicator (gráficos)
-- Gestão de estado: Provider, Riverpod ou BLoC
-
 ## Coaching Conversacional e Feedback Personalizado
 Para enriquecer a experiência, integramos um LLM que age como coach pessoal:
 
