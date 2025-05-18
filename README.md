@@ -1,26 +1,31 @@
 # Projeto-Integrador
 
-Este projeto visa desenvolver um sistema de IA para identificar acessos anómalos a dados sensíveis, com base em logs de utilizadores. Utiliza redes neurais como Autoencoders e LSTM, treinadas para reconhecer desvios em relação ao comportamento normal dos utilizadores.
+Este projeto tem como objetivo desenvolver uma aplicação móvel multiplataforma em para auxiliar o utilizador a criar e manter cadeias de hábitos, reforçando comportamentos saudáveis ou produtivos através de notificações diárias e visualização de progresso.
 
 ## Objetivos
-- Recolher e processar dados de acesso a sistemas
-- Analisar padrões de comportamento normais
-- Treinar redes neurais para deteção de anomalias
-- Avaliar os resultados com métricas de precisão e recall
-- Gerar alertas automáticos
+- Permitir criar, editar e eliminar hábitos com título, ícone, cor e descrição.
+- Definir frequências: diária, dias específicos da semana ou intervalos de horas.
+- Enviar lembretes por push notifications (FCM) e notificações locais nos horários configurados.
+- Registar a conclusão dos hábitos diretamente da notificação ou manualmente na app.
+- Exibir progresso mensal em calendário e estatísticas (streak atual, streak mais longo e percentagem de conclusão).
 
-## Tecnologias
-- Python, TensorFlow/PyTorch, Pandas, Scikit-learn
-- PostgreSQL ou MongoDB
-- (Opcional) Elasticsearch + Kibana
+## Coaching Conversacional e Feedback Personalizado
+Para enriquecer a experiência, integramos um LLM que age como coach pessoal:
 
-## Tarefas Planeadas
-- Simular/recolher logs de acesso
-- Pré-processar os dados
-- Implementar Autoencoder
-- Treinar e avaliar o modelo
-- Testar LSTM como alternativa
-- Integrar sistema de alertas
-- Criar visualizações e dashboards
+O que faz:
+- Conversa e motiva o utilizador.
+- Sugere ajustes de metas e responde a dúvidas, por exemplo: “Por que não consigo manter o hábito de acordar cedo?”.
 
+Como funciona:
+
+- Recolhe o histórico dos hábitos (últimos 7–30 dias) para dar contexto.
+- Constrói prompts que incluem: histórico de hábitos + objetivo do utilizador + pergunta.
+- Gera respostas num tom motivacional, com dicas práticas e personalizadas.
+
+## Participantes
+
+- Lourenço Correia nº 60983
+- Diogo Piçarra nº 60589
+- Catarina Valério nº 58546
+- Rodrigo Pereira nº 60608
 
